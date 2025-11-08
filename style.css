@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Montserrat', sans-serif;
+    text-decoration: none;
+    text-transform: capitalize;
+    color:var(--text);
+}
+
+html{
+    font-size:1rem;
+    scroll-behavior: smooth;
+    scroll-padding-top: 15%;
+    overflow-x: hidden;
+
+}
+
+header{
+    position: fixed;
+    width: 100%;
+    padding: 20px 100px;
+    background: var(--background);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    z-index: 1000;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+header .logo img{
+    width:30%;
+}
+
+header .navbar a{
+font-size: 1rem;
+color: var(--text2);
+padding: 0 1.5rem;
+
+}
+
+header .navbar a:hover{
+
+    color: var(--text);
+}
+
+header .icons a{
+    font-size: 1rem;
+    color: var(--text2);
+    margin-left: 1.5rem;
+}
+header .icons a:hover{
+        color: var(--text);
+
+} 
+
+header #toggle{
+    display:none;
+}
+
+header .fa-bars{
+    font-size:1rem;
+    color:var(--text);
+    padding:0.5rem  2rem;
+    border: 0.1rem solid rgba(0,0,0,0.3);
+    border-radius: 2rem;
+    cursor: pointer;
+    display: none;
+}
+
+.home .content{
+    height:100vh;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: var(--background);
+
+}
+
+.home .content .text{
+    width:50%;
+    padding: 5% 10%;
+}
+.home  img{
+    width:100%;
+}
+
+.home .btn{
+    display:inline-block;
+    padding:1rem 3rem;
+    font-size:1rem;
+    color:var(--text);
+    border:0.1rem solid var(--text);
+    border-radius:2rem;
+    margin-top:1rem;
+    cursor:pointer;
+}
+
+.home .btn:hover{
+    background-color: var(--text);
+    color: var(--background);
+}
+/*
+@media (max-width: 990px) {
+  html {
+    font-size: 0.7rem;
+
+  }
+  header {
+    padding: 20px 30px;
+  }
+}
+@media (max-width: 768px) {
+     html .fa-bars{
+        display: block;
+
+  }
+header .navbar{
+    position: absolute;
+    top:0; 
+    left:0;
+    right:0;
+    background-color:#eee;
+    border-top: 0.1rem solid rgba(0,0,0,0.1);
+    clip-path: polygon(0 0, 100% 0, 0 0);
+}
+
+header #toggle:checked ~ .navbar{
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+header .navbar a{
+    display: block;
+    padding: 1.5rem;
+    border-bottom: 0.1rem solid rgba(0,0,0,0.1);
+
+}
+}
+
+@media (max-width: 450px) {
+  html {
+    font-size: 0.6rem;
+
+  }
+} 
+  */
